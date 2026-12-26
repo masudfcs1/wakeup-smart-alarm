@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "wakeup",
+    "name": "WakeUp",
     "slug": "wakeup",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,31 +8,69 @@
     "scheme": "wakeup",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "supportsTablet": true,
+      "bundleIdentifier": "app.wakeup.smartalarm",
+      "infoPlist": {
+        "NSCameraUsageDescription": "WakeUp uses the camera for Photo, QR Code, Barcode, and Squat wake-up missions.",
+        "NSMicrophoneUsageDescription": "WakeUp uses the microphone for Voice wake-up missions.",
+        "NSSpeechRecognitionUsageDescription": "WakeUp uses speech recognition to verify your wake-up phrase during Voice missions.",
+        "NSMotionUsageDescription": "WakeUp uses motion sensors for Shake, Walking, and Squat wake-up missions.",
+        "NSFaceIDUsageDescription": "WakeUp uses Face ID to protect alarm settings and unlock the app.",
+        "NSPhotoLibraryUsageDescription": "WakeUp uses your photo library for avatars and optional custom images.",
+        "UIBackgroundModes": ["audio", "fetch"]
+      }
     },
     "android": {
+      "package": "app.wakeup.smartalarm",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#DDFBE8",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.VIBRATE",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.USE_EXACT_ALARM",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT",
+        "android.permission.ACTIVITY_RECOGNITION",
+        "android.permission.WAKE_LOCK"
+      ]
     },
     "web": {
-      "output": "server",
-      "favicon": "./assets/images/favicon.png"
+      "output": "single",
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png",
+      "name": "WakeUp — Smart Alarm & Sleep Assistant"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
+          "backgroundColor": "#E3FBEA",
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "imageWidth": 110
         }
-      ]
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/icon.png",
+          "color": "#20C96A",
+          "defaultChannel": "wakeup-alarms"
+        }
+      ],
+      "expo-audio",
+      "expo-secure-store",
+      "expo-sharing",
+      "expo-sqlite"
     ],
     "experiments": {
       "typedRoutes": true,
