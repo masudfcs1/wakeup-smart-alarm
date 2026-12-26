@@ -167,10 +167,11 @@ export default function AlarmsScreen() {
             />
           ) : (
             <View style={{ gap: 12 }}>
-              {displayed.map((alarm) => {
+              {displayed.map((alarm, idx) => {
                 const p = formatClockParts(alarm.hour, alarm.minute, settings.use24Hour);
+                const cardBg = idx % 2 === 1 ? theme.surfaceCream : theme.surface;
                 return (
-                  <GlowCard key={alarm.id} style={styles.alarmCard}>
+                  <GlowCard key={alarm.id} style={[styles.alarmCard, { backgroundColor: cardBg }]}>
                     <View style={styles.alarmMainRow}>
                       <Pressable
                         onPress={() => router.push({ pathname: '/alarm-editor', params: { id: alarm.id } })}

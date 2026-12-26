@@ -1,48 +1,30 @@
 <svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="darkBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0D2148"/>
-      <stop offset="52%" stop-color="#08142C"/>
-      <stop offset="100%" stop-color="#040A17"/>
+      <stop offset="0%" stop-color="#1E2F23"/>
+      <stop offset="50%" stop-color="#121E16"/>
+      <stop offset="100%" stop-color="#09110C"/>
     </linearGradient>
-    <radialGradient id="aurora" cx="50%" cy="46%" r="52%">
-      <stop offset="0%" stop-color="#24CF6C" stop-opacity="0.34"/>
-      <stop offset="55%" stop-color="#4CC9F0" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#08142C" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="neonArc" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#72EFDD"/>
-      <stop offset="52%" stop-color="#2AD870"/>
-      <stop offset="100%" stop-color="#3A86FF"/>
+    <linearGradient id="sageArc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D3E2B3"/>
+      <stop offset="52%" stop-color="#76945A"/>
+      <stop offset="100%" stop-color="#4B6B39"/>
     </linearGradient>
     <linearGradient id="cres" x1="15%" y1="10%" x2="85%" y2="90%">
-      <stop offset="0%" stop-color="#E6FFF4"/>
-      <stop offset="55%" stop-color="#72EFDD"/>
-      <stop offset="100%" stop-color="#24CF6C"/>
+      <stop offset="0%" stop-color="#F6F7F2"/>
+      <stop offset="55%" stop-color="#D3E2B3"/>
+      <stop offset="100%" stop-color="#7D9963"/>
     </linearGradient>
-    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="16" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
   </defs>
 
   <rect width="1024" height="1024" fill="url(#darkBg)"/>
-  <circle cx="512" cy="512" r="460" fill="url(#aurora)"/>
+  <circle cx="512" cy="512" r="338" fill="none" stroke="#25382B" stroke-width="26"/>
+  <path d="M 512 174 A 338 338 0 0 1 834 612" fill="none" stroke="url(#sageArc)" stroke-width="28" stroke-linecap="round"/>
 
-  <!-- Orbital sleep dial ring -->
-  <circle cx="512" cy="512" r="338" fill="none" stroke="#1E3A6A" stroke-width="26"/>
-  <path d="M 512 174 A 338 338 0 0 1 834 612" fill="none" stroke="url(#neonArc)" stroke-width="28" stroke-linecap="round" filter="url(#glow)"/>
+  <circle cx="512" cy="174" r="24" fill="#121E16" stroke="#D3E2B3" stroke-width="8"/>
+  <circle cx="834" cy="612" r="24" fill="#121E16" stroke="#76945A" stroke-width="8"/>
 
-  <!-- Handle dots -->
-  <circle cx="512" cy="174" r="24" fill="#0A1935" stroke="#72EFDD" stroke-width="8"/>
-  <circle cx="834" cy="612" r="24" fill="#0A1935" stroke="#2AD870" stroke-width="8"/>
-
-  <!-- Luminous crescent -->
-  <path d="M 538 310 C 424 316 340 412 346 526 C 352 638 446 724 560 718 C 618 715 670 688 704 646 C 656 664 600 660 554 636 C 470 592 438 492 478 408 C 494 372 514 338 538 310 Z" fill="url(#cres)" filter="url(#glow)"/>
-
-  <!-- Starlight sparkles -->
-  <path d="M 656 362 L 668 394 L 700 406 L 668 418 L 656 450 L 644 418 L 612 406 L 644 394 Z" fill="#E6FFF4"/>
-  <circle cx="624" cy="316" r="7" fill="#72EFDD"/>
-  <circle cx="378" cy="306" r="5" fill="#FFFFFF" opacity="0.8"/>
-  <circle cx="248" cy="628" r="4" fill="#72EFDD" opacity="0.6"/>
+  <path d="M 538 310 C 424 316 340 412 346 526 C 352 638 446 724 560 718 C 618 715 670 688 704 646 C 656 664 600 660 554 636 C 470 592 438 492 478 408 C 494 372 514 338 538 310 Z" fill="url(#cres)"/>
+  <path d="M 656 362 L 668 394 L 700 406 L 668 418 L 656 450 L 644 418 L 612 406 L 644 394 Z" fill="#F6F7F2"/>
+  <circle cx="624" cy="316" r="7" fill="#D3E2B3"/>
 </svg>

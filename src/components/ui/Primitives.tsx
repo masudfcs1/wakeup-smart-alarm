@@ -412,7 +412,7 @@ export function ToastOverlay() {
   );
 }
 
-const CONFETTI_COLORS = ['#24CF6C', '#74EC9F', '#41B8F5', '#FBBF24', '#F472B6', '#A78BFA'];
+const CONFETTI_COLORS = ['#567241', '#173A29', '#D3E2B3', '#C97B27', '#4E7A82', '#E0B96B'];
 
 function ConfettiPiece({ index }: { index: number }) {
   const y = useSharedValue(-20);

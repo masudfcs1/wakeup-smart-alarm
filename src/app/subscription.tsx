@@ -38,7 +38,7 @@ export default function SubscriptionScreen() {
       <SafeAreaView style={{ flex: 1 }} edges={['top', 'bottom']}>
         <AppHeader title="WakeUp Pro" onBack={() => router.back()} hideRight />
         <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.scroll}>
-          <LinearGradient colors={theme.primaryGradient} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.hero}>
+          <LinearGradient colors={theme.heroDark} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.hero}>
             <PillBadge label="Local Billing Simulation · No Real Charge" bg="rgba(255,255,255,0.24)" color="#FFFFFF" />
             <Text style={styles.heroTitle}>
               {sub.tier === 'premium' ? 'Pro Plan Active' : 'Unlock Your Calmest Mornings'}

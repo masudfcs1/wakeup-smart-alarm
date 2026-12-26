@@ -91,7 +91,7 @@ export function MathMissionView({ config, onComplete }: { config: MissionConfig;
   );
 }
 
-const MEM_COLORS = ['#24CF6C', '#41B8F5', '#F59E0B', '#EC4899'];
+const MEM_COLORS = ['#567241', '#4B7880', '#C97B27', '#B86455'];
 const CARD_EMOJIS = ['🌙', '☀️', '🔥', '💧'];
 
 export function MemoryMissionView({ config, onComplete }: { config: MissionConfig; onComplete: () => void }) {
@@ -341,7 +341,7 @@ export function PuzzleMissionView({ config, onComplete }: { config: MissionConfi
   const [logicAns, setLogicAns] = useState('');
   const [err, setErr] = useState('');
 
-  const jigColors = ['#74EC9F', '#2AD870', '#41B8F5', '#16BE5D'];
+  const jigColors = ['#8AA870', '#567241', '#4B7880', '#173A29'];
   const jigLabels = ['↖ Sunrise', '↗ Dew', '↙ Dawn', '↘ Mint'];
 
   return (

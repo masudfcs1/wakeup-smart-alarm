@@ -15,7 +15,7 @@ import { formatDateKey } from '@/utils/time';
 
 const CAT_ICONS: Record<Habit['category'], { emoji: string; color: string }> = {
   hydration: { emoji: '💧', color: '#38BDF8' },
-  exercise: { emoji: '🏃', color: '#24CF6C' },
+  exercise: { emoji: '🏃', color: '#567241' },
   meditation: { emoji: '🧘', color: '#A78BFA' },
   reading: { emoji: '📚', color: '#F59E0B' },
   journal: { emoji: '✍️', color: '#F472B6' },

@@ -1,39 +1,27 @@
 <svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="sunGrad" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#FF5F1F"/>
-      <stop offset="50%" stop-color="#FF9F2E"/>
-      <stop offset="100%" stop-color="#FFE066"/>
+      <stop offset="0%" stop-color="#B8643B"/>
+      <stop offset="55%" stop-color="#D9914A"/>
+      <stop offset="100%" stop-color="#EED18B"/>
     </linearGradient>
-    <linearGradient id="mintRing" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#74EC9F"/>
-      <stop offset="55%" stop-color="#22CC6A"/>
-      <stop offset="100%" stop-color="#0E9F57"/>
+    <linearGradient id="mossRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8DA871"/>
+      <stop offset="55%" stop-color="#567241"/>
+      <stop offset="100%" stop-color="#173A29"/>
     </linearGradient>
   </defs>
 
-  <rect width="1024" height="1024" fill="#F7FBF8"/>
-
-  <!-- Alarm bell crown ears -->
+  <rect width="1024" height="1024" fill="#F5F3EC"/>
   <path d="M 272 308 A 276 276 0 0 1 392 216" fill="none" stroke="url(#sunGrad)" stroke-width="40" stroke-linecap="round"/>
   <path d="M 632 216 A 276 276 0 0 1 752 308" fill="none" stroke="url(#sunGrad)" stroke-width="40" stroke-linecap="round"/>
-
-  <!-- Outer circular dial -->
-  <circle cx="512" cy="542" r="292" fill="none" stroke="url(#mintRing)" stroke-width="48"/>
-
-  <!-- Rising sunrise dome behind horizon -->
+  <circle cx="512" cy="542" r="292" fill="none" stroke="url(#mossRing)" stroke-width="48"/>
   <path d="M 326 576 A 186 186 0 0 1 698 576 Z" fill="url(#sunGrad)"/>
-
-  <!-- Clean geometric sun rays -->
-  <line x1="512" y1="308" x2="512" y2="352" stroke="#FF8A38" stroke-width="24" stroke-linecap="round"/>
-  <line x1="364" y1="368" x2="394" y2="398" stroke="#FFA73B" stroke-width="22" stroke-linecap="round"/>
-  <line x1="660" y1="368" x2="630" y2="398" stroke="#FFA73B" stroke-width="22" stroke-linecap="round"/>
-
-  <!-- Crisp mint wave horizon bars -->
-  <rect x="292" y="616" width="440" height="32" rx="16" fill="url(#mintRing)"/>
-  <rect x="348" y="676" width="328" height="28" rx="14" fill="#74EC9F"/>
-
-  <!-- Bottom bell feet -->
-  <path d="M 322 794 L 272 848" stroke="#102018" stroke-width="34" stroke-linecap="round"/>
-  <path d="M 702 794 L 752 848" stroke="#102018" stroke-width="34" stroke-linecap="round"/>
+  <line x1="512" y1="308" x2="512" y2="352" stroke="#C97B27" stroke-width="24" stroke-linecap="round"/>
+  <line x1="364" y1="368" x2="394" y2="398" stroke="#D9914A" stroke-width="22" stroke-linecap="round"/>
+  <line x1="660" y1="368" x2="630" y2="398" stroke="#D9914A" stroke-width="22" stroke-linecap="round"/>
+  <rect x="292" y="616" width="440" height="32" rx="16" fill="url(#mossRing)"/>
+  <rect x="348" y="676" width="328" height="28" rx="14" fill="#A9BF8D"/>
+  <path d="M 322 794 L 272 848" stroke="#14211A" stroke-width="34" stroke-linecap="round"/>
+  <path d="M 702 794 L 752 848" stroke="#14211A" stroke-width="34" stroke-linecap="round"/>
 </svg>

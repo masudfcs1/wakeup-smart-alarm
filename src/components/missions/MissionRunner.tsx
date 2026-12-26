@@ -23,10 +23,12 @@ import type { MissionConfig, MissionType } from '@/types/models';
 export function MissionRunner({
   missions,
   snoozeEscalationCount = 0,
+  inverted = false,
   onAllComplete,
 }: {
   missions: MissionConfig[];
   snoozeEscalationCount?: number;
+  inverted?: boolean;
   onAllComplete: (completed: MissionType[]) => void;
 }) {
   const theme = useAppTheme();
@@ -65,7 +67,7 @@ export function MissionRunner({
         />
       </View>
 
-      <Text style={[styles.hint, { color: theme.textSecondary }]}>{meta?.description}</Text>
+      <Text style={[styles.hint, { color: inverted ? 'rgba(244,247,238,0.92)' : theme.textSecondary }]}>{meta?.description}</Text>
 
       <View key={`${current.id}_${step}`}>
         {effectiveMission.type === 'math' && <MathMissionView config={effectiveMission} onComplete={handleStepDone} />}

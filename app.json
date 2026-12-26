@@ -23,7 +23,7 @@
     "android": {
       "package": "app.wakeup.smartalarm",
       "adaptiveIcon": {
-        "backgroundColor": "#DDFBE8",
+        "backgroundColor": "#EEF1EA",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
@@ -54,7 +54,7 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#E3FBEA",
+          "backgroundColor": "#EEF1EA",
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 110
         }
@@ -63,7 +63,7 @@
         "expo-notifications",
         {
           "icon": "./assets/images/icon.png",
-          "color": "#20C96A",
+          "color": "#567241",
           "defaultChannel": "wakeup-alarms"
         }
       ],

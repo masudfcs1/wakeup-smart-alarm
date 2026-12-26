@@ -20,16 +20,16 @@ export default function HubScreen() {
   const adminRole = useWakeUpStore((s) => s.admin.activeRole);
 
   const modules = [
-    { title: 'AI Sleep Assistant', sub: 'Natural-language alarm creator & weekly reports', icon: 'sparkles' as const, color: '#24CF6C', route: '/assistant' as const, badge: 'Smart' },
-    { title: 'Mission Lab & Builder', sub: 'Preview all 11 wake-up missions & combos', icon: 'game-controller' as const, color: '#F59E0B', route: '/missions-lab' as const, badge: '11 types' },
-    { title: 'Habits & Morning Routines', sub: `${habits.length} daily habits & checklists`, icon: 'checkbox' as const, color: '#3B82F6', route: '/habits' as const },
-    { title: 'Achievements & Themes', sub: `Level ${gamification.level} · ${gamification.xp} XP · Leaderboard`, icon: 'trophy' as const, color: '#A78BFA', route: '/gamification' as const },
-    { title: 'Family, Couple & Team', sub: `${groups.length} shared alarm groups & parental mode`, icon: 'people' as const, color: '#EC4899', route: '/social' as const },
-    { title: 'Calendar, Reminders & Timers', sub: `${reminders.filter((r) => !r.completed).length} active reminders & countdowns`, icon: 'calendar' as const, color: '#06B6D4', route: '/calendar' as const },
-    { title: 'Widgets & Quick Actions', sub: 'Home & Lock Screen widget previews', icon: 'apps' as const, color: '#10B981', route: '/widgets' as const },
-    { title: 'WakeUp Pro Plans', sub: subscription.tier === 'premium' ? 'Pro Active (local)' : 'Free plan · Start 7-day trial', icon: 'diamond' as const, color: '#F97316', route: '/subscription' as const, badge: subscription.tier === 'premium' ? 'PRO' : 'Free' },
-    { title: 'Settings & Travel Modes', sub: 'Themes, language, export, accessibility', icon: 'settings' as const, color: '#64748B', route: '/settings' as const },
-    { title: 'Admin Console (RBAC)', sub: `Role: ${adminRole} · Analytics, flags, tickets`, icon: 'shield-checkmark' as const, color: '#EF4444', route: '/admin' as const, badge: 'Admin' },
+    { title: 'AI Sleep Assistant', sub: 'Natural-language alarm creator & weekly reports', icon: 'sparkles' as const, color: '#567241', route: '/assistant' as const, badge: 'Smart' },
+    { title: 'Mission Lab & Builder', sub: 'Preview all 11 wake-up missions & combos', icon: 'game-controller' as const, color: '#C97B27', route: '/missions-lab' as const, badge: '11 types' },
+    { title: 'Habits & Morning Routines', sub: `${habits.length} daily habits & checklists`, icon: 'checkbox' as const, color: '#4B7880', route: '/habits' as const },
+    { title: 'Achievements & Themes', sub: `Level ${gamification.level} · ${gamification.xp} XP · Leaderboard`, icon: 'trophy' as const, color: '#7A688A', route: '/gamification' as const },
+    { title: 'Family, Couple & Team', sub: `${groups.length} shared alarm groups & parental mode`, icon: 'people' as const, color: '#B86455', route: '/social' as const },
+    { title: 'Calendar, Reminders & Timers', sub: `${reminders.filter((r) => !r.completed).length} active reminders & countdowns`, icon: 'calendar' as const, color: '#3F7280', route: '/calendar' as const },
+    { title: 'Widgets & Quick Actions', sub: 'Home & Lock Screen widget previews', icon: 'apps' as const, color: '#173A29', route: '/widgets' as const },
+    { title: 'WakeUp Pro Plans', sub: subscription.tier === 'premium' ? 'Pro Active (local)' : 'Free plan · Start 7-day trial', icon: 'diamond' as const, color: '#B8643B', route: '/subscription' as const, badge: subscription.tier === 'premium' ? 'PRO' : 'Free' },
+    { title: 'Settings & Travel Modes', sub: 'Themes, language, export, accessibility', icon: 'settings' as const, color: '#6E7A70', route: '/settings' as const },
+    { title: 'Admin Console (RBAC)', sub: `Role: ${adminRole} · Analytics, flags, tickets`, icon: 'shield-checkmark' as const, color: '#B84D3D', route: '/admin' as const, badge: 'Admin' },
   ];
 
   return (

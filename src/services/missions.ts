@@ -15,17 +15,17 @@ export interface MissionMeta {
 }
 
 export const MISSION_CATALOG: MissionMeta[] = [
-  { type: 'math', label: 'Mathematics', shortLabel: 'Math', description: 'Solve randomized arithmetic under time pressure', emoji: '🧮', isPremium: false, accentColor: '#24CF6C', baseXp: 50 },
-  { type: 'shake', label: 'Shake Phone', shortLabel: 'Shake', description: 'Shake your device vigorously to wake your body', emoji: '📳', isPremium: false, requiresSensor: true, accentColor: '#41B8F5', baseXp: 40 },
-  { type: 'typing', label: 'Typing Phrase', shortLabel: 'Type', description: 'Type a mindful morning sentence accurately', emoji: '⌨️', isPremium: false, accentColor: '#8B5CF6', baseXp: 45 },
-  { type: 'memory', label: 'Memory Match', shortLabel: 'Memory', description: 'Repeat color/number patterns or match cards', emoji: '🧠', isPremium: false, accentColor: '#EC4899', baseXp: 55 },
-  { type: 'puzzle', label: 'Brain Puzzle', shortLabel: 'Puzzle', description: 'Sliding tiles, jigsaw swap, word scramble or logic', emoji: '🧩', isPremium: false, accentColor: '#F59E0B', baseXp: 65 },
-  { type: 'qr', label: 'QR Code Scan', shortLabel: 'QR', description: 'Walk to bathroom/kitchen and scan your saved QR', emoji: '📱', isPremium: false, requiresCamera: true, accentColor: '#10B981', baseXp: 70 },
-  { type: 'barcode', label: 'Barcode Scan', shortLabel: 'Barcode', description: 'Scan a registered product barcode to prove you are up', emoji: '🏷️', isPremium: true, requiresCamera: true, accentColor: '#06B6D4', baseXp: 70 },
-  { type: 'photo', label: 'Photo Match', shortLabel: 'Photo', description: 'Take a live photo matching a registered spot', emoji: '📸', isPremium: true, requiresCamera: true, accentColor: '#F97316', baseXp: 75 },
-  { type: 'walking', label: 'Walk Steps', shortLabel: 'Walk', description: 'Get moving with pedometer step verification', emoji: '👟', isPremium: true, requiresSensor: true, accentColor: '#22C55E', baseXp: 65 },
-  { type: 'squat', label: 'Squat Reps', shortLabel: 'Squat', description: 'Perform squats with motion/camera-guided tracking', emoji: '🏋️', isPremium: true, requiresSensor: true, accentColor: '#EF4444', baseXp: 85 },
-  { type: 'voice', label: 'Voice Affirmation', shortLabel: 'Voice', description: 'Speak the wake-up phrase clearly aloud', emoji: '🎙️', isPremium: true, requiresMic: true, accentColor: '#6366F1', baseXp: 55 },
+  { type: 'math', label: 'Mathematics', shortLabel: 'Math', description: 'Solve randomized arithmetic under time pressure', emoji: '🧮', isPremium: false, accentColor: '#567241', baseXp: 50 },
+  { type: 'shake', label: 'Shake Phone', shortLabel: 'Shake', description: 'Shake your device vigorously to wake your body', emoji: '📳', isPremium: false, requiresSensor: true, accentColor: '#4B7880', baseXp: 40 },
+  { type: 'typing', label: 'Typing Phrase', shortLabel: 'Type', description: 'Type a mindful morning sentence accurately', emoji: '⌨️', isPremium: false, accentColor: '#7A688A', baseXp: 45 },
+  { type: 'memory', label: 'Memory Match', shortLabel: 'Memory', description: 'Repeat color/number patterns or match cards', emoji: '🧠', isPremium: false, accentColor: '#B86455', baseXp: 55 },
+  { type: 'puzzle', label: 'Brain Puzzle', shortLabel: 'Puzzle', description: 'Sliding tiles, jigsaw swap, word scramble or logic', emoji: '🧩', isPremium: false, accentColor: '#C97B27', baseXp: 65 },
+  { type: 'qr', label: 'QR Code Scan', shortLabel: 'QR', description: 'Walk to bathroom/kitchen and scan your saved QR', emoji: '📱', isPremium: false, requiresCamera: true, accentColor: '#173A29', baseXp: 70 },
+  { type: 'barcode', label: 'Barcode Scan', shortLabel: 'Barcode', description: 'Scan a registered product barcode to prove you are up', emoji: '🏷️', isPremium: true, requiresCamera: true, accentColor: '#3F7280', baseXp: 70 },
+  { type: 'photo', label: 'Photo Match', shortLabel: 'Photo', description: 'Take a live photo matching a registered spot', emoji: '📸', isPremium: true, requiresCamera: true, accentColor: '#B8643B', baseXp: 75 },
+  { type: 'walking', label: 'Walk Steps', shortLabel: 'Walk', description: 'Get moving with pedometer step verification', emoji: '👟', isPremium: true, requiresSensor: true, accentColor: '#4B6B39', baseXp: 65 },
+  { type: 'squat', label: 'Squat Reps', shortLabel: 'Squat', description: 'Perform squats with motion/camera-guided tracking', emoji: '🏋️', isPremium: true, requiresSensor: true, accentColor: '#B84D3D', baseXp: 85 },
+  { type: 'voice', label: 'Voice Affirmation', shortLabel: 'Voice', description: 'Speak the wake-up phrase clearly aloud', emoji: '🎙️', isPremium: true, requiresMic: true, accentColor: '#5B6C82', baseXp: 55 },
 ];
 
 export const MISSION_META_MAP: Record<MissionType, MissionMeta> = Object.fromEntries(

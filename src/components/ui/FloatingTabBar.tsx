@@ -68,11 +68,11 @@ export function FloatingTabBar({ state, emitter, navigateToTab }: TabBarLiteProp
               <Pressable key={route.key} onPress={onPress} accessibilityRole="tab" accessibilityState={{ selected: true }}>
                 <LinearGradient
                   colors={theme.primaryGradient}
-                  start={{ x: 0, y: 0.2 }}
-                  end={{ x: 1, y: 0.8 }}
-                  style={[styles.activePill, { shadowColor: theme.primary }]}
+                  start={{ x: 0, y: 0.1 }}
+                  end={{ x: 1, y: 0.9 }}
+                  style={[styles.activePill, { shadowColor: theme.primaryStrong }]}
                 >
-                  <Ionicons name={cfg.activeIcon} size={20} color="#FFFFFF" />
+                  <Ionicons name={cfg.activeIcon} size={19} color="#FFFFFF" />
                   <Text style={styles.activeLabel} numberOfLines={1}>
                     {label}
                   </Text>
@@ -90,7 +90,7 @@ export function FloatingTabBar({ state, emitter, navigateToTab }: TabBarLiteProp
               accessibilityState={{ selected: false }}
               style={({ pressed }) => [
                 styles.inactiveCircle,
-                { backgroundColor: theme.tabInactiveBg, opacity: pressed ? 0.7 : 1 },
+                { backgroundColor: theme.tabInactiveBg, opacity: pressed ? 0.72 : 1 },
               ]}
             >
               <Ionicons name={cfg.icon} size={20} color={theme.tabInactiveIcon} />
@@ -129,9 +129,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 18,
     borderRadius: RADII.pill,
     shadowOffset: { width: 0, height: 6 },
-    shadowOpacity: 0.3,
+    shadowOpacity: 0.24,
     shadowRadius: 12,
-    elevation: 5,
+    elevation: 4,
   },
   activeLabel: {
     color: '#FFFFFF',

@@ -29,8 +29,8 @@ export default function GamificationScreen() {
         <AppHeader title="Rewards & Themes" onBack={() => router.back()} hideRight />
         <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.scroll}>
           {/* Level Hero */}
-          <LinearGradient colors={theme.primaryGradient} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.hero}>
-            <ProgressRing size={88} progress={xpInLevel / 250} label={`L${g.level}`} sublabel={`${xpInLevel}/250`} color="#FFFFFF" />
+          <LinearGradient colors={theme.heroDark} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={styles.hero}>
+            <ProgressRing size={88} progress={xpInLevel / 250} label={`L${g.level}`} sublabel={`${xpInLevel}/250`} color="#D3E2B3" />
             <View style={{ flex: 1 }}>
               <Text style={{ color: '#FFFFFF', fontSize: 22, fontWeight: '800' }}>{g.xp} Total XP</Text>
               <Text style={{ color: 'rgba(255,255,255,0.88)', fontSize: 13, marginTop: 2 }}>

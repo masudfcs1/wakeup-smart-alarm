@@ -38,12 +38,12 @@ const REPEAT_OPTIONS: { id: RepeatType; label: string }[] = [
 ];
 
 const SUNRISE_THEMES: { id: AlarmThemeId; label: string; color: string }[] = [
-  { id: 'mint', label: 'Mint Glow', color: '#24CF6C' },
-  { id: 'sunrise', label: 'Sunrise', color: '#FF7A2F' },
-  { id: 'midnight', label: 'Midnight', color: '#8B5CF6' },
-  { id: 'ocean', label: 'Ocean', color: '#38BDF8' },
-  { id: 'aurora', label: 'Aurora', color: '#10B981' },
-  { id: 'sunset', label: 'Sunset', color: '#F43F5E' },
+  { id: 'mint', label: 'Botanical Sage', color: '#567241' },
+  { id: 'sunrise', label: 'Terracotta', color: '#B8643B' },
+  { id: 'midnight', label: 'Midnight Plum', color: '#6E58A6' },
+  { id: 'ocean', label: 'Eucalyptus', color: '#3F7280' },
+  { id: 'aurora', label: 'Forest Mist', color: '#214A36' },
+  { id: 'sunset', label: 'Clay Rose', color: '#B84D3D' },
 ];
 
 export default function AlarmEditorScreen() {

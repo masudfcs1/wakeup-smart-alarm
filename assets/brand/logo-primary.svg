@@ -1,65 +1,52 @@
 <svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="12%" y1="4%" x2="88%" y2="96%">
-      <stop offset="0%" stop-color="#C8FCE0"/>
-      <stop offset="38%" stop-color="#5CE594"/>
-      <stop offset="76%" stop-color="#1EC964"/>
-      <stop offset="100%" stop-color="#0D9F4B"/>
+    <linearGradient id="bg" x1="8%" y1="6%" x2="92%" y2="94%">
+      <stop offset="0%" stop-color="#28573F"/>
+      <stop offset="48%" stop-color="#173A29"/>
+      <stop offset="100%" stop-color="#0D2419"/>
     </linearGradient>
-    <radialGradient id="topGlow" cx="30%" cy="22%" r="60%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <radialGradient id="sageGlow" cx="32%" cy="22%" r="64%">
+      <stop offset="0%" stop-color="#D3E2B3" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#173A29" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="sunCore" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FFF7C2"/>
-      <stop offset="55%" stop-color="#FFD166"/>
-      <stop offset="100%" stop-color="#FF9F1C"/>
+      <stop offset="0%" stop-color="#FBF0D2"/>
+      <stop offset="60%" stop-color="#E5B65C"/>
+      <stop offset="100%" stop-color="#C97B27"/>
     </radialGradient>
-    <linearGradient id="moonGlass" x1="15%" y1="8%" x2="82%" y2="92%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="68%" stop-color="#F1FFF6"/>
-      <stop offset="100%" stop-color="#C9F7DB"/>
+    <linearGradient id="moonLeaf" x1="12%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#F6F8F2"/>
+      <stop offset="56%" stop-color="#DCE6C8"/>
+      <stop offset="100%" stop-color="#A8BF88"/>
     </linearGradient>
-    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12"/>
-    </linearGradient>
-    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
-      <feDropShadow dx="0" dy="22" stdDeviation="28" flood-color="#076A31" flood-opacity="0.28"/>
-    </filter>
-    <filter id="sunHalo" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="22" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <filter id="softDrop" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#07150E" flood-opacity="0.45"/>
     </filter>
   </defs>
 
-  <!-- Full-bleed luminous mint-emerald icon canvas -->
+  <!-- Deep Forest Pine luxury icon canvas -->
   <rect width="1024" height="1024" fill="url(#bg)"/>
-  <rect width="1024" height="1024" fill="url(#topGlow)"/>
+  <rect width="1024" height="1024" fill="url(#sageGlow)"/>
 
-  <!-- Subtle concentric dial rings -->
-  <circle cx="512" cy="512" r="386" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="4" stroke-dasharray="14 22"/>
-  <circle cx="512" cy="512" r="316" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+  <!-- Delicate organic botanical dial ring -->
+  <circle cx="512" cy="512" r="384" fill="none" stroke="#D3E2B3" stroke-opacity="0.22" stroke-width="4" stroke-dasharray="14 20"/>
+  <circle cx="512" cy="512" r="312" fill="none" stroke="#D3E2B3" stroke-opacity="0.14" stroke-width="2"/>
 
-  <!-- Subtle alarm crown arc accents at top corners -->
-  <path d="M 276 292 A 280 280 0 0 1 398 202" fill="none" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round" opacity="0.88" filter="url(#softShadow)"/>
-  <path d="M 626 202 A 280 280 0 0 1 748 292" fill="none" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round" opacity="0.88" filter="url(#softShadow)"/>
+  <!-- Alarm crown arcs in soft matcha ivory -->
+  <path d="M 276 294 A 280 280 0 0 1 398 202" fill="none" stroke="#E4ECCF" stroke-width="34" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 626 202 A 280 280 0 0 1 748 294" fill="none" stroke="#E4ECCF" stroke-width="34" stroke-linecap="round" opacity="0.9"/>
 
-  <!-- Soft translucent glass halo disc -->
-  <circle cx="512" cy="526" r="276" fill="#FFFFFF" fill-opacity="0.14" stroke="url(#rim)" stroke-width="3"/>
-
-  <!-- Warm sunrise orb cradled inside the crescent -->
-  <circle cx="592" cy="468" r="88" fill="#FFE082" fill-opacity="0.32" filter="url(#sunHalo)"/>
+  <!-- Warm halo & honey sunrise orb -->
+  <circle cx="592" cy="468" r="96" fill="#E5B65C" fill-opacity="0.18"/>
   <circle cx="592" cy="468" r="64" fill="url(#sunCore)"/>
 
-  <!-- Sculptural glass crescent moon forming a clock sweep -->
-  <g filter="url(#softShadow)">
-    <path d="M 556 266 C 402 266 286 382 286 534 C 286 686 404 800 554 798 C 646 797 724 750 766 678 C 718 698 662 702 606 686 C 492 652 436 532 470 416 C 488 354 518 304 556 266 Z" fill="url(#moonGlass)"/>
+  <!-- Sculptural botanical crescent moon -->
+  <g filter="url(#softDrop)">
+    <path d="M 556 266 C 402 266 286 382 286 534 C 286 686 404 800 554 798 C 646 797 724 750 766 678 C 718 698 662 702 606 686 C 492 652 436 532 470 416 C 488 354 518 304 556 266 Z" fill="url(#moonLeaf)"/>
   </g>
 
-  <!-- Crisp 4-point starlight sparkles -->
-  <path d="M 730 318 L 744 358 L 784 372 L 744 386 L 730 426 L 716 386 L 676 372 L 716 358 Z" fill="#FFFFFF" opacity="0.96"/>
-  <path d="M 358 368 L 366 392 L 390 400 L 366 408 L 358 432 L 350 408 L 326 400 L 350 392 Z" fill="#FFFFFF" opacity="0.82"/>
-  <circle cx="678" cy="272" r="11" fill="#FFFFFF" opacity="0.76"/>
-  <circle cx="422" cy="642" r="9" fill="#FFFFFF" opacity="0.55"/>
+  <!-- Refined 4-point sparkles -->
+  <path d="M 730 318 L 742 356 L 780 368 L 742 380 L 730 418 L 718 380 L 680 368 L 718 356 Z" fill="#F2F6E9" opacity="0.92"/>
+  <circle cx="678" cy="272" r="10" fill="#D3E2B3" opacity="0.72"/>
+  <circle cx="422" cy="642" r="8" fill="#F6F8F2" opacity="0.45"/>
 </svg>

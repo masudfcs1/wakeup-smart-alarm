@@ -121,19 +121,19 @@ export default function HomeScreen() {
             </View>
           </View>
 
-          {/* Hero Live Clock + Next Alarm Luminous Card */}
+          {/* Hero Live Clock + Next Alarm Deep Forest Pine Card */}
           <LinearGradient
-            colors={theme.primaryGradient}
+            colors={theme.heroDark}
             start={{ x: 0, y: 0 }}
             end={{ x: 1, y: 1 }}
-            style={[styles.heroCard, { shadowColor: theme.primary }]}
+            style={[styles.heroCard, { shadowColor: theme.shadowColor }]}
           >
             <View style={styles.heroSparkleDot1} />
             <View style={styles.heroSparkleDot2} />
             <View style={styles.heroTopLine}>
-              <View style={styles.heroPill}>
-                <Ionicons name="alarm" size={13} color="#FFFFFF" />
-                <Text style={styles.heroPillText}>
+              <View style={[styles.heroPill, { backgroundColor: 'rgba(211,226,179,0.22)' }]}>
+                <Ionicons name="alarm" size={13} color={theme.surfaceMatcha} />
+                <Text style={[styles.heroPillText, { color: theme.isDark ? '#FFFFFF' : '#EBF2DF' }]}>
                   {nextInfo ? `${t(settings.language, 'nextAlarm')} · ${formatCountdown(nextInfo.remainingMs)}` : 'No active alarm'}
                 </Text>
               </View>
@@ -160,10 +160,10 @@ export default function HomeScreen() {
                 onPress={() =>
                   nextInfo ? triggerAlarmNow(nextInfo.alarm.id) : router.push('/alarm-dial')
                 }
-                style={styles.heroActionBtn}
+                style={[styles.heroActionBtn, { backgroundColor: '#FFFFFF' }]}
               >
-                <Ionicons name={nextInfo ? 'play' : 'add'} size={16} color="#103820" />
-                <Text style={styles.heroActionText}>{nextInfo ? 'Test Ring' : 'New'}</Text>
+                <Ionicons name={nextInfo ? 'play' : 'add'} size={15} color={theme.primaryStrong} />
+                <Text style={[styles.heroActionText, { color: theme.primaryStrong }]}>{nextInfo ? 'Test Ring' : 'New'}</Text>
               </Pressable>
             </View>
           </LinearGradient>
@@ -172,9 +172,9 @@ export default function HomeScreen() {
           <View style={styles.quickRow}>
             {[
               { label: 'Sleep Dial', icon: 'time-outline' as const, route: '/alarm-dial' as const, color: theme.primary },
-              { label: 'AI Coach', icon: 'chatbubbles-outline' as const, route: '/assistant' as const, color: '#41B8F5' },
-              { label: 'Missions', icon: 'flash-outline' as const, route: '/missions-lab' as const, color: '#F59E0B' },
-              { label: 'Habits', icon: 'checkmark-circle-outline' as const, route: '/habits' as const, color: '#8B5CF6' },
+              { label: 'AI Coach', icon: 'chatbubbles-outline' as const, route: '/assistant' as const, color: theme.info },
+              { label: 'Missions', icon: 'flash-outline' as const, route: '/missions-lab' as const, color: theme.warning },
+              { label: 'Habits', icon: 'checkmark-circle-outline' as const, route: '/habits' as const, color: theme.primaryStrong },
             ].map((item) => (
               <Pressable
                 key={item.label}
@@ -214,7 +214,7 @@ export default function HomeScreen() {
                 progress={analytics.consistencyScore / 100}
                 label={`${analytics.consistencyScore}%`}
                 sublabel="Consistency"
-                color="#A78BFA"
+                color={theme.warning}
               />
             </View>
             <View style={[styles.disclaimerLine, { borderTopColor: theme.borderSoft }]}>
@@ -232,7 +232,7 @@ export default function HomeScreen() {
               label="Wake Streak"
               value={`${gamification.currentStreak} days`}
               sub={`Best ${gamification.longestStreak}d · Lvl ${gamification.level}`}
-              tint="#F97316"
+              tint={theme.warning}
               onPress={() => router.push('/gamification')}
             />
             <MetricTile
@@ -240,24 +240,30 @@ export default function HomeScreen() {
               label="Weather Wake Brief"
               value={`${weather.tempC}°C ${weather.emoji}`}
               sub={weather.condition}
-              tint="#3B82F6"
+              tint={theme.info}
             />
           </View>
 
-          {/* Motivational Message & Calendar Intelligence */}
+          {/* Editorial Matcha Leaf Motivational Callout (matching center phone quote card!) */}
           {settings.motivationalQuotesEnabled && (
-            <GlowCard style={styles.quoteCard}>
-              <View style={styles.quoteHeader}>
-                <PillBadge label="Daily Spark" icon="sparkles" />
-                {settings.travelMode.enabled && (
-                  <PillBadge label={`Travel ${settings.travelMode.shiftHours >= 0 ? '+' : ''}${settings.travelMode.shiftHours}h`} color="#D97706" bg="#FEF3C7" icon="airplane" />
-                )}
+            <Pressable
+              onPress={() => router.push('/assistant')}
+              style={[
+                styles.matchaQuoteCard,
+                { backgroundColor: theme.surfaceMatcha, borderColor: theme.borderSoft },
+              ]}
+            >
+              <View style={{ flex: 1, gap: 6 }}>
+                <Text style={[styles.quoteMark, { color: theme.primaryStrong }]}>“</Text>
+                <Text style={[styles.quoteText, { color: theme.text }]}>{quote}</Text>
+                <Text style={[styles.calBrief, { color: theme.textSecondary }]}>
+                  {calSuggestion.headline} — {calSuggestion.recommendedWakeTime ? `wake by ${calSuggestion.recommendedWakeTime}` : 'steady rhythm'}
+                </Text>
               </View>
-              <Text style={[styles.quoteText, { color: theme.text }]}>“{quote}”</Text>
-              <Text style={[styles.calBrief, { color: theme.textMuted }]}>
-                {calSuggestion.headline} — {calSuggestion.reason}
-              </Text>
-            </GlowCard>
+              <View style={[styles.quoteCircleBtn, { backgroundColor: theme.primaryStrong }]}>
+                <Ionicons name="play" size={18} color="#FFFFFF" />
+              </View>
+            </Pressable>
           )}
 
           {/* Active Alarms Preview */}
@@ -268,13 +274,17 @@ export default function HomeScreen() {
             style={{ marginTop: 14 }}
           />
           <View style={{ gap: 10 }}>
-            {(activeAlarms.length > 0 ? activeAlarms : alarms).slice(0, 3).map((alarm) => {
+            {(activeAlarms.length > 0 ? activeAlarms : alarms).slice(0, 3).map((alarm, idx) => {
               const p = formatClockParts(alarm.hour, alarm.minute, settings.use24Hour);
+              const isWarm = idx % 2 === 1;
               return (
                 <GlowCard
                   key={alarm.id}
                   onPress={() => router.push({ pathname: '/alarm-editor', params: { id: alarm.id } })}
-                  style={styles.alarmRow}
+                  style={[
+                    styles.alarmRow,
+                    { backgroundColor: isWarm ? theme.surfaceCream : theme.surfaceSoft },
+                  ]}
                 >
                   <View style={{ flex: 1 }}>
                     <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 5 }}>
@@ -399,7 +409,7 @@ const styles = StyleSheet.create({
     paddingVertical: 9,
     borderRadius: RADII.pill,
   },
-  heroActionText: { color: '#103820', fontSize: 12, fontWeight: '800' },
+  heroActionText: { color: '#173A29', fontSize: 12, fontWeight: '800' },
   quickRow: { flexDirection: 'row', gap: 10, marginBottom: 18 },
   quickChip: {
     flex: 1,
@@ -424,10 +434,24 @@ const styles = StyleSheet.create({
   },
   disclaimerText: { fontSize: 11, flex: 1 },
   metricRow: { flexDirection: 'row', gap: 12, marginBottom: 14 },
-  quoteCard: { gap: 8 },
-  quoteHeader: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 6 },
-  quoteText: { fontSize: 15, fontWeight: '600', lineHeight: 22 },
-  calBrief: { fontSize: 12, lineHeight: 17 },
+  matchaQuoteCard: {
+    borderRadius: 24,
+    padding: 18,
+    borderWidth: 1,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 14,
+  },
+  quoteMark: { fontSize: 28, fontWeight: '800', lineHeight: 24, marginBottom: -4 },
+  quoteCircleBtn: {
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  quoteText: { fontSize: 15, fontWeight: '700', lineHeight: 21 },
+  calBrief: { fontSize: 12, lineHeight: 16, fontWeight: '500' },
   alarmRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12 },
   alarmTime: { fontSize: 23, fontWeight: '800', fontVariant: ['tabular-nums'], letterSpacing: -0.5 },
   alarmPeriod: { fontSize: 13, fontWeight: '700' },

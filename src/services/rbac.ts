@@ -25,11 +25,11 @@ export const ROLE_PERMISSIONS: Record<AdminRole, AdminPermission[]> = {
 };
 
 export const ADMIN_ROLES: { role: AdminRole; label: string; color: string; summary: string }[] = [
-  { role: 'SUPER_ADMIN', label: 'Super Admin', color: '#24CF6C', summary: 'Full access incl. billing & role controls' },
-  { role: 'ADMIN', label: 'Admin', color: '#41B8F5', summary: 'Users, flags, content, tickets, broadcasts' },
-  { role: 'SUPPORT', label: 'Support', color: '#F59E0B', summary: 'Analytics view & support ticket resolution' },
-  { role: 'CONTENT_MANAGER', label: 'Content', color: '#A78BFA', summary: 'Sound library, banners, broadcasts' },
-  { role: 'ANALYST', label: 'Analyst', color: '#10B981', summary: 'Read-only metrics & audit logs' },
+  { role: 'SUPER_ADMIN', label: 'Super Admin', color: '#173A29', summary: 'Full access incl. billing & role controls' },
+  { role: 'ADMIN', label: 'Admin', color: '#567241', summary: 'Users, flags, content, tickets, broadcasts' },
+  { role: 'SUPPORT', label: 'Support', color: '#C97B27', summary: 'Analytics view & support ticket resolution' },
+  { role: 'CONTENT_MANAGER', label: 'Content', color: '#4B7880', summary: 'Sound library, banners, broadcasts' },
+  { role: 'ANALYST', label: 'Analyst', color: '#7A688A', summary: 'Read-only metrics & audit logs' },
 ];
 
 export function hasAdminPermission(role: AdminRole, permission: AdminPermission): boolean {

@@ -34,7 +34,7 @@ export async function initializeNotifications(): Promise<void> {
         name: 'WakeUp Alarms',
         importance: Notifications.AndroidImportance.MAX,
         vibrationPattern: [0, 400, 200, 400],
-        lightColor: '#24CF6C',
+        lightColor: '#567241',
         lockscreenVisibility: Notifications.AndroidNotificationVisibility.PUBLIC,
         bypassDnd: true,
         sound: 'default',

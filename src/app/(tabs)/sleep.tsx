@@ -112,10 +112,10 @@ export default function SleepScreen() {
         <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.scroll}>
           {/* Live Sleep Recorder Hero */}
           <LinearGradient
-            colors={theme.primaryGradient}
+            colors={theme.heroDark}
             start={{ x: 0, y: 0 }}
             end={{ x: 1, y: 1 }}
-            style={[styles.heroCard, { shadowColor: theme.primary }]}
+            style={[styles.heroCard, { shadowColor: theme.shadowColor }]}
           >
             <View style={{ flex: 1 }}>
               <PillBadge label={activeStart ? 'Recording sleep...' : 'Sleep Tracker'} bg="rgba(255,255,255,0.22)" color="#FFFFFF" />
@@ -131,8 +131,8 @@ export default function SleepScreen() {
                 onPress={() => (activeStart ? setLogModalOpen(true) : startSleepSession())}
                 style={styles.heroWhiteBtn}
               >
-                <Ionicons name={activeStart ? 'stop' : 'moon'} size={16} color="#0E3820" />
-                <Text style={styles.heroWhiteText}>{activeStart ? 'Wake Up' : 'Sleep Now'}</Text>
+                <Ionicons name={activeStart ? 'stop' : 'moon'} size={16} color={theme.primaryStrong} />
+                <Text style={[styles.heroWhiteText, { color: theme.primaryStrong }]}>{activeStart ? 'Wake Up' : 'Sleep Now'}</Text>
               </Pressable>
               <Pressable onPress={() => setLogModalOpen(true)} style={styles.heroGhostBtn}>
                 <Text style={styles.heroGhostText}>+ Log</Text>
@@ -281,8 +281,8 @@ export default function SleepScreen() {
             </View>
             <View style={[styles.divider, { backgroundColor: theme.borderSoft }]} />
             <View style={styles.healthRow}>
-              <View style={[styles.healthIcon, { backgroundColor: '#DCFCE7' }]}>
-                <Ionicons name="fitness" size={18} color="#16A34A" />
+              <View style={[styles.healthIcon, { backgroundColor: '#E7EFE0' }]}>
+                <Ionicons name="fitness" size={18} color="#4B6B39" />
               </View>
               <View style={{ flex: 1 }}>
                 <Text style={{ fontSize: 14, fontWeight: '700', color: theme.text }}>Android Health Connect</Text>
@@ -455,7 +455,7 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     borderRadius: RADII.pill,
   },
-  heroWhiteText: { color: '#0E3820', fontSize: 13, fontWeight: '800' },
+  heroWhiteText: { color: '#173A29', fontSize: 13, fontWeight: '800' },
   heroGhostBtn: {
     paddingHorizontal: 16,
     paddingVertical: 10,

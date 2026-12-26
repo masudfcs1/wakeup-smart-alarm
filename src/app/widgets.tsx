@@ -47,7 +47,7 @@ export default function WidgetsScreen() {
       platform: 'WidgetKit / Glance',
       render: () => (
         <View style={[styles.wDark, { backgroundColor: '#0E1C16' }]}>
-          <Text style={{ fontSize: 11, color: '#74EC9F', fontWeight: '700' }}>LOCK SCREEN</Text>
+          <Text style={{ fontSize: 11, color: '#D3E2B3', fontWeight: '700' }}>LOCK SCREEN</Text>
           <Text style={{ fontSize: 34, color: '#FFFFFF', fontWeight: '800', fontVariant: ['tabular-nums'] }}>
             {formatTimeLabel(now.getHours(), now.getMinutes(), settings.use24Hour)}
           </Text>

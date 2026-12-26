@@ -6,13 +6,13 @@
 
 <br />
 
-[![Expo 58](https://img.shields.io/badge/Expo-58.1-102018?style=for-the-badge&logo=expo&logoColor=74EC9F)](https://expo.dev)
-[![React Native](https://img.shields.io/badge/React%20Native-0.88-13B457?style=for-the-badge&logo=react&logoColor=white)](https://reactnative.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-6.0%20Strict-2563EB?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Local-First](https://img.shields.io/badge/Storage-100%25%20Local--First-24CF6C?style=for-the-badge&logo=sqlite&logoColor=white)](#local-first-persistence)
-[![Platforms](https://img.shields.io/badge/Platforms-iOS%20%7C%20Android%20%7C%20Web-0E7490?style=for-the-badge)](#getting-started)
-[![Tests](https://img.shields.io/badge/Tests-14%2F14%20Passing-16A34A?style=for-the-badge)](#verification--quality)
-[![Lint](https://img.shields.io/badge/ESLint-0%20Errors%20%7C%200%20Warnings-10B981?style=for-the-badge)](#verification--quality)
+[![Expo 58](https://img.shields.io/badge/Expo-58.1-14211A?style=for-the-badge&logo=expo&logoColor=D3E2B3)](https://expo.dev)
+[![React Native](https://img.shields.io/badge/React%20Native-0.88-567241?style=for-the-badge&logo=react&logoColor=white)](https://reactnative.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6.0%20Strict-4B7880?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Local-First](https://img.shields.io/badge/Storage-100%25%20Local--First-173A29?style=for-the-badge&logo=sqlite&logoColor=D3E2B3)](#local-first-persistence)
+[![Platforms](https://img.shields.io/badge/Platforms-iOS%20%7C%20Android%20%7C%20Web-567241?style=for-the-badge)](#getting-started)
+[![Tests](https://img.shields.io/badge/Tests-14%2F14%20Passing-4B6B39?style=for-the-badge)](#verification--quality)
+[![Lint](https://img.shields.io/badge/ESLint-0%20Errors%20%7C%200%20Warnings-173A29?style=for-the-badge)](#verification--quality)
 
 <p align="center">
   <strong>Rise sharper. Sleep deeper. Zero snooze excuses.</strong><br/>
@@ -54,7 +54,7 @@ Every frame below is captured directly from the live running Expo 58 build (`412
 
 ## 📱 App Screenshots Showcase
 
-### 1. Core Alarm & Luminous Mint Experience
+### 1. Core Alarm & Botanical Sage Experience
 <p align="center">
   <img src="docs/screenshots/showcase-core.png" alt="Core Alarm Screens: Home Dashboard, Alarm Hero, Interactive Sleep Dial, Full-Screen Ringing" width="100%" />
 </p>
@@ -99,7 +99,7 @@ Every frame below is captured directly from the live running Expo 58 build (`412
 
 ## 🎨 Brand Identity & Logo Suite
 
-WakeUp features a bespoke, editable vector brand identity engineered for both light luminous mint surfaces and deep midnight dark modes. The primary app icon is already wired into [app.json](app.json), `assets/images/icon.png`, `splash-icon.png`, `favicon.png`, and `android-icon-monochrome.png`.
+WakeUp features a bespoke, editable vector brand identity engineered for calm **Botanical Sage, Deep Forest Pine, Matcha Leaf & Warm Linen** surfaces as well as midnight dark modes. The primary app icon is already wired into [app.json](app.json), `assets/images/icon.png`, `splash-icon.png`, `favicon.png`, and `android-icon-monochrome.png`.
 
 <p align="center">
   <img src="assets/brand/logo-wordmark.png" alt="WakeUp Horizontal Wordmark Logo" width="82%" />
@@ -111,10 +111,10 @@ WakeUp features a bespoke, editable vector brand identity engineered for both li
 
 | Asset | Purpose | Editable SVG | High-DPI PNG |
 | :--- | :--- | :---: | :---: |
-| **Primary App Icon** | Luminous Mint glass crescent + sunrise orb & alarm crown | [`logo-primary.svg`](assets/brand/logo-primary.svg) | [`logo-primary.png`](assets/brand/logo-primary.png) |
+| **Primary App Icon** | Deep Forest Pine crescent + warm honey sunrise & alarm crown | [`logo-primary.svg`](assets/brand/logo-primary.svg) | [`logo-primary.png`](assets/brand/logo-primary.png) |
 | **Horizontal Wordmark** | Flagship lockup for README, web & marketing headers | [`logo-wordmark.svg`](assets/brand/logo-wordmark.svg) | [`logo-wordmark.png`](assets/brand/logo-wordmark.png) |
-| **Midnight Edition** | Dark-mode aurora crescent encircled by an orbital dial | [`logo-dark.svg`](assets/brand/logo-dark.svg) | [`logo-dark.png`](assets/brand/logo-dark.png) |
-| **Sunrise Horizon** | Alternate emblem blending sunrise arc & emerald wave rings | [`logo-sunrise.svg`](assets/brand/logo-sunrise.svg) | [`logo-sunrise.png`](assets/brand/logo-sunrise.png) |
+| **Midnight Edition** | Dark-mode charcoal & sage orbital dial emblem | [`logo-dark.svg`](assets/brand/logo-dark.svg) | [`logo-dark.png`](assets/brand/logo-dark.png) |
+| **Sunrise Horizon** | Alternate emblem blending terracotta dawn & moss rings | [`logo-sunrise.svg`](assets/brand/logo-sunrise.svg) | [`logo-sunrise.png`](assets/brand/logo-sunrise.png) |
 | **Monochrome Mark** | Adaptive Android icon, favicons & print stencil | [`logo-mono.svg`](assets/brand/logo-mono.svg) | [`logo-mono.png`](assets/brand/logo-mono.png) |
 | **Hero Banner** | Full-width GitHub README & release announcement header | [`hero-banner.svg`](assets/brand/hero-banner.svg) | [`hero-banner.png`](assets/brand/hero-banner.png) |
 
@@ -208,12 +208,12 @@ flowchart TD
 
 | Theme | Mode | Primary Accent | Unlock |
 | :--- | :---: | :---: | :--- |
-| **Luminous Mint** *(default)* | Light | `#24CF6C` | Free |
+| **Botanical Sage** *(default)* | Light | `#567241` / `#173A29` | Free |
 | **Deep Navy** | Dark | `#4CC9F0` | Free |
-| **Midnight Purple** | Dark | `#A78BFA` | 250 XP |
-| **Sunrise Glow** | Light | `#FF7A2F` | 500 XP |
-| **Soft Ocean** | Light | `#1E9CEB` | 750 XP / Pro |
-| **Golden Honey** | Light | `#F59E0B` | 1200 XP / Pro |
+| **Midnight Plum** | Dark | `#A78BFA` | 250 XP |
+| **Terracotta Dawn** | Light | `#B8643B` | 500 XP |
+| **Eucalyptus Mist** | Light | `#3F7280` | 750 XP / Pro |
+| **Oat & Honey** | Light | `#9A8233` | 1200 XP / Pro |
 
 ---
 
@@ -323,5 +323,5 @@ npm start
 Distributed under the **MIT License**. See [LICENSE](LICENSE) for more information.
 
 <div align="center">
-  <sub>Built with care using Expo 58, React Native, TypeScript & Luminous Mint Design Craft.</sub>
+  <sub>Built with care using Expo 58, React Native, TypeScript &amp; Botanical Sage Design Craft.</sub>
 </div>

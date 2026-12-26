@@ -33,12 +33,12 @@ import type { AlarmThemeId, MissionType } from '@/types/models';
 import { formatClockParts } from '@/utils/time';
 
 const ALARM_GRADIENTS: Record<AlarmThemeId, [string, string, string]> = {
-  mint: ['#73EA9F', '#2AD870', '#0F994A'],
-  sunrise: ['#FFD36E', '#FF8E3C', '#E04819'],
-  midnight: ['#4C1D95', '#2E1065', '#0F172A'],
-  ocean: ['#7DD3FC', '#0EA5E9', '#0369A1'],
-  aurora: ['#6EE7B7', '#22D3EE', '#6366F1'],
-  sunset: ['#FDA4AF', '#F43F5E', '#881337'],
+  mint: ['#3F5D37', '#24422C', '#14291E'],
+  sunrise: ['#D8935B', '#B8643B', '#6A331C'],
+  midnight: ['#3D2966', '#251844', '#100B22'],
+  ocean: ['#5B8C99', '#3B6E7C', '#1D3E48'],
+  aurora: ['#7D9C6A', '#4B7880', '#1B3A32'],
+  sunset: ['#C97B67', '#9F4D3F', '#4E221D'],
 };
 
 export default function RingingScreen() {
@@ -201,7 +201,7 @@ export default function RingingScreen() {
                   }}
                   style={styles.primaryRingBtn}
                 >
-                  <Ionicons name={alarm.missions.length > 0 ? 'flash' : 'checkmark-circle'} size={22} color="#0E3820" />
+                  <Ionicons name={alarm.missions.length > 0 ? 'flash' : 'checkmark-circle'} size={22} color="#173A29" />
                   <Text style={styles.primaryRingText}>
                     {alarm.missions.length > 0 ? `Start Wake Mission (${alarm.missions.length})` : 'Dismiss Alarm'}
                   </Text>
@@ -245,6 +245,7 @@ export default function RingingScreen() {
               <MissionRunner
                 missions={alarm.missions}
                 snoozeEscalationCount={alarm.snooze.escalateDifficulty ? activeSnoozeCount : 0}
+                inverted
                 onAllComplete={(completed) => finishAlarm('mission', completed)}
               />
               <Pressable onPress={() => setMode('ring')} style={{ alignSelf: 'center', padding: 8 }}>
@@ -260,6 +261,7 @@ export default function RingingScreen() {
               </Text>
               <MissionRunner
                 missions={[createDefaultMission('math', 'easy')]}
+                inverted
                 onAllComplete={() => {
                   snoozeActiveAlarm();
                   router.replace('/(tabs)');
@@ -339,7 +341,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: 10,
   },
-  primaryRingText: { color: '#0E3820', fontSize: 17, fontWeight: '800' },
+  primaryRingText: { color: '#173A29', fontSize: 17, fontWeight: '800' },
   snoozeBtn: {
     height: 52,
     borderRadius: RADII.pill,
