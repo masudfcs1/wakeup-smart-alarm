@@ -1,0 +1,65 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="12%" y1="4%" x2="88%" y2="96%">
+      <stop offset="0%" stop-color="#C8FCE0"/>
+      <stop offset="38%" stop-color="#5CE594"/>
+      <stop offset="76%" stop-color="#1EC964"/>
+      <stop offset="100%" stop-color="#0D9F4B"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="30%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7C2"/>
+      <stop offset="55%" stop-color="#FFD166"/>
+      <stop offset="100%" stop-color="#FF9F1C"/>
+    </radialGradient>
+    <linearGradient id="moonGlass" x1="15%" y1="8%" x2="82%" y2="92%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#F1FFF6"/>
+      <stop offset="100%" stop-color="#C9F7DB"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    </linearGradient>
+    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="28" flood-color="#076A31" flood-opacity="0.28"/>
+    </filter>
+    <filter id="sunHalo" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="22" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Full-bleed luminous mint-emerald icon canvas -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#topGlow)"/>
+
+  <!-- Subtle concentric dial rings -->
+  <circle cx="512" cy="512" r="386" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="4" stroke-dasharray="14 22"/>
+  <circle cx="512" cy="512" r="316" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+
+  <!-- Subtle alarm crown arc accents at top corners -->
+  <path d="M 276 292 A 280 280 0 0 1 398 202" fill="none" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round" opacity="0.88" filter="url(#softShadow)"/>
+  <path d="M 626 202 A 280 280 0 0 1 748 292" fill="none" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round" opacity="0.88" filter="url(#softShadow)"/>
+
+  <!-- Soft translucent glass halo disc -->
+  <circle cx="512" cy="526" r="276" fill="#FFFFFF" fill-opacity="0.14" stroke="url(#rim)" stroke-width="3"/>
+
+  <!-- Warm sunrise orb cradled inside the crescent -->
+  <circle cx="592" cy="468" r="88" fill="#FFE082" fill-opacity="0.32" filter="url(#sunHalo)"/>
+  <circle cx="592" cy="468" r="64" fill="url(#sunCore)"/>
+
+  <!-- Sculptural glass crescent moon forming a clock sweep -->
+  <g filter="url(#softShadow)">
+    <path d="M 556 266 C 402 266 286 382 286 534 C 286 686 404 800 554 798 C 646 797 724 750 766 678 C 718 698 662 702 606 686 C 492 652 436 532 470 416 C 488 354 518 304 556 266 Z" fill="url(#moonGlass)"/>
+  </g>
+
+  <!-- Crisp 4-point starlight sparkles -->
+  <path d="M 730 318 L 744 358 L 784 372 L 744 386 L 730 426 L 716 386 L 676 372 L 716 358 Z" fill="#FFFFFF" opacity="0.96"/>
+  <path d="M 358 368 L 366 392 L 390 400 L 366 408 L 358 432 L 350 408 L 326 400 L 350 392 Z" fill="#FFFFFF" opacity="0.82"/>
+  <circle cx="678" cy="272" r="11" fill="#FFFFFF" opacity="0.76"/>
+  <circle cx="422" cy="642" r="9" fill="#FFFFFF" opacity="0.55"/>
+</svg>

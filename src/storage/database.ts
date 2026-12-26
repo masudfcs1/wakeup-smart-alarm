@@ -1,4 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import type { SQLiteDatabase } from 'expo-sqlite';
 import { Platform } from 'react-native';
 
 import { createSeedDatabase } from '@/storage/seed';
@@ -8,7 +9,7 @@ const STORAGE_KEY = 'wakeup:db:v1';
 const SQLITE_DB_NAME = 'wakeup_local.db';
 
 let sqliteReady = false;
-let sqliteDb: { execAsync: (q: string) => Promise<void>; runAsync: (q: string, p?: unknown[]) => Promise<unknown>; getFirstAsync: <T>(q: string, p?: unknown[]) => Promise<T | null> } | null = null;
+let sqliteDb: SQLiteDatabase | null = null;
 
 async function ensureSqliteMirror() {
   if (Platform.OS === 'web' || sqliteReady) return;

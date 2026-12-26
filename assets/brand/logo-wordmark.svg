@@ -1,0 +1,37 @@
+<svg width="1280" height="360" viewBox="0 0 1280 360" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgW" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECFCF2"/>
+      <stop offset="50%" stop-color="#F7FBF8"/>
+      <stop offset="100%" stop-color="#E4FAEC"/>
+    </linearGradient>
+    <linearGradient id="icGrad" x1="12%" y1="4%" x2="88%" y2="96%">
+      <stop offset="0%" stop-color="#9DF7C3"/>
+      <stop offset="48%" stop-color="#2AD870"/>
+      <stop offset="100%" stop-color="#11A952"/>
+    </linearGradient>
+    <radialGradient id="sunW" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF5B8"/>
+      <stop offset="100%" stop-color="#FFA62B"/>
+    </radialGradient>
+    <filter id="shW" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#13A554" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="360" rx="36" fill="url(#bgW)"/>
+
+  <!-- Icon Lockup -->
+  <g transform="translate(210, 74)" filter="url(#shW)">
+    <rect width="212" height="212" rx="54" fill="url(#icGrad)"/>
+    <path d="M 56 64 A 56 56 0 0 1 82 44" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.9"/>
+    <path d="M 130 44 A 56 56 0 0 1 156 64" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.9"/>
+    <circle cx="122" cy="96" r="18" fill="url(#sunW)"/>
+    <path d="M 114 58 C 82 60 58 84 58 114 C 58 144 84 168 114 168 C 134 167 152 156 160 140 C 146 146 132 146 118 142 C 94 134 82 108 90 84 C 96 72 104 64 114 58 Z" fill="#FFFFFF"/>
+    <path d="M 152 68 L 155 77 L 164 80 L 155 83 L 152 92 L 149 83 L 140 80 L 149 77 Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="468" y="182" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="112" font-weight="800" letter-spacing="-4" fill="#102018">WakeUp<tspan fill="#24CF6C">.</tspan></text>
+  <text x="474" y="236" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="29" font-weight="600" letter-spacing="3.2" fill="#4A6457">SMART ALARM  ·  SLEEP ASSISTANT</text>
+</svg>
